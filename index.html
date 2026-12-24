@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Dexter Pamplona — full-stack software developer crafting polished digital products."
+    />
+    <meta name="theme-color" content="#09070d" />
+    <title>Dexter Pamplona — Software Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+    <div class="noise" aria-hidden="true"></div>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="Dexter Pamplona — back to top">
+        <img class="brand-logo" src="dexter-profile.jpg" alt="" aria-hidden="true" />
+        <span class="brand-name">Dexter Pamplona<small>Software developer</small></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#about" data-nav-link>About</a>
+        <a href="#skills" data-nav-link>Skills</a>
+        <a href="#services" data-nav-link>Services</a>
+        <a href="#experience" data-nav-link>Experience</a>
+      </nav>
+
+      <a class="availability" href="#contact">
+        <span aria-hidden="true"></span>
+        Available for work
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="sr-only">Toggle navigation menu</span>
+        <i></i><i></i>
+      </button>
+
+      <nav class="mobile-nav" id="mobile-menu" aria-label="Mobile navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#services">Services</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-code" aria-hidden="true">
+          <div class="code-lines code-lines-secondary">
+            <span class="code-line" data-line="224">  <span class="code-key">const</span> lagY = <span class="code-name">Math</span>.<span class="code-name">max</span>(-<span class="code-value">20</span>, <span class="code-name">Math</span>.<span class="code-name">min</span>(<span class="code-value">24</span>, velocityY * <span class="code-value">0.025</span>));</span>
+            <span class="code-line" data-line="225">  <span class="code-key">const</span> slackSag = <span class="code-name">Math</span>.<span class="code-name">min</span>(<span class="code-value">58</span>, <span class="code-name">Math</span>.<span class="code-name">max</span>(<span class="code-value">0</span>, restLength - distance) * <span class="code-value">0.36</span>);</span>
+            <span class="code-line" data-line="226">  <span class="code-key">const</span> sway = <span class="code-name">Math</span>.<span class="code-name">max</span>(-<span class="code-value">30</span>, <span class="code-name">Math</span>.<span class="code-name">min</span>(<span class="code-value">30</span>, x * <span class="code-value">0.12</span>)) / svgScale;</span>
+            <span class="code-line" data-line="227">  <span class="code-key">const</span> leftStart = anchorX - <span class="code-value">24</span>;</span>
+            <span class="code-line" data-line="228">  <span class="code-key">const</span> rightStart = anchorX + <span class="code-value">24</span>;</span>
+            <span class="code-line" data-line="229">  <span class="code-key">const</span> controlY = anchorY + (y - anchorY) * <span class="code-value">0.43</span> + slackSag;</span>
+            <span class="code-line" data-line="230">  <span class="code-key">const</span> leftCurve = [</span>
+            <span class="code-line" data-line="231">    { x: leftStart, y: anchorY + <span class="code-value">4</span> },</span>
+            <span class="code-line" data-line="232">    { x: leftStart + sway * <span class="code-value">0.3</span>, y: controlY - lagY },</span>
+            <span class="code-line" data-line="233">    { x: leftEndX - lagX, y: anchorY + (leftEndY - anchorY) * <span class="code-value">0.72</span></span>
+            <span class="code-line" data-line="">    + slackSag },</span>
+            <span class="code-line" data-line="234">    { x: leftEndX, y: leftEndY },</span>
+            <span class="code-line" data-line="235">  ];</span>
+            <span class="code-line" data-line="236">  <span class="code-key">const</span> rightCurve = [</span>
+            <span class="code-line" data-line="237">    { x: rightStart, y: anchorY + <span class="code-value">4</span> },</span>
+            <span class="code-line" data-line="238">    { x: rightStart + sway * <span class="code-value">0.3</span>, y: controlY - lagY },</span>
+            <span class="code-line" data-line="239">    { x: rightEndX - lagX, y: anchorY + (rightEndY - anchorY) * <span class="code-value">0.72</span></span>
+            <span class="code-line" data-line="">    + slackSag },</span>
+            <span class="code-line" data-line="240">    { x: rightEndX, y: rightEndY },</span>
+            <span class="code-line" data-line="241">  ];</span>
+            <span class="code-line" data-line="242">  <span class="code-key">const</span> fabricShape = <span class="code-string">`${ribbonOutline(leftCurve)} ${ribbonOutline(rightCurve)}`</span>;</span>
+            <span class="code-line" data-line="243">  leftGuide.<span class="code-name">setAttribute</span>(<span class="code-string">"d"</span>, <span class="code-name">curvePath</span>(leftCurve));</span>
+            <span class="code-line" data-line="244">  rightGuide.<span class="code-name">setAttribute</span>(<span class="code-string">"d"</span>, <span class="code-name">curvePath</span>([...rightCurve].<span class="code-name">reverse</span>()));</span>
+            <span class="code-line" data-line="245">  pin.<span class="code-name">setAttribute</span>(<span class="code-string">"transform"</span>, <span class="code-string">`translate(${anchorX} ${anchorY + 4})`</span>);</span>
+            <span class="code-line" data-line="246"></span>
+            <span class="code-line" data-line="247">  idCard.style.<span class="code-name">setProperty</span>(<span class="code-string">"--x"</span>, <span class="code-string">`${x}px`</span>);</span>
+            <span class="code-line" data-line="248">  idCard.style.<span class="code-name">setProperty</span>(<span class="code-string">"--y"</span>, <span class="code-string">`${y}px`</span>);</span>
+            <span class="code-line" data-line="249">  idCard.style.<span class="code-name">setProperty</span>(<span class="code-string">"--angle"</span>, <span class="code-string">`${cardAngle}rad`</span>);</span>
+            <span class="code-line" data-line="250">  idCard.style.<span class="code-name">setProperty</span>(<span class="code-string">"--card-tilt-x"</span>, <span class="code-string">`${Math.max(-9, Math.min(9, -velocityY * 0.025))}deg`</span>);</span>
+            <span class="code-line" data-line="251">  idCard.style.<span class="code-name">setProperty</span>(<span class="code-string">"--card-tilt-y"</span>, <span class="code-string">`${Math.max(-10, Math.min(10, velocityX * 0.035))}deg`</span>);</span>
+            <span class="code-line" data-line="252">  ribbonPaths.<span class="code-name">forEach</span>((path, index) =&gt; {</span>
+            <span class="code-line" data-line="253">    path.<span class="code-name">setAttribute</span>(<span class="code-string">"d"</span>, fabricShape);</span>
+            <span class="code-line" data-line="254">    <span class="code-key">if</span> (index === <span class="code-value">0</span>) path.<span class="code-name">setAttribute</span>(<span class="code-string">"transform"</span>, <span class="code-string">"translate(0 3)"</span>);</span>
+            <span class="code-line" data-line="255">  });</span>
+            <span class="code-line" data-line="256">}</span>
+          </div>
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow reveal">
+            <span class="eyebrow-line"></span>
+            Full-stack developer · Banisilan, North Cotabato
+          </p>
+          <h1 id="hero-title" class="reveal">
+            <span class="hero-title-line"><span class="hero-tag" aria-hidden="true">&lt;h1&gt;</span> I design &amp; code</span>
+            <span class="hero-title-line hero-title-violet">websites that</span>
+            <span class="hero-title-line hero-title-cyan">feel inevitable. <span class="hero-tag hero-tag-close" aria-hidden="true">&lt;/h1&gt;</span></span>
+          </h1>
+          <p class="hero-intro reveal">
+            <span class="hero-intro-line"><span class="hero-intro-mark" aria-hidden="true">// </span>I <span class="hero-intro-key">design and build</span> expressive, reliable software where thoughtful</span>
+            <span class="hero-intro-line"><span class="hero-intro-mark" aria-hidden="true">// </span>interaction meets <span class="hero-intro-accent">clean engineering.</span></span>
+          </p>
+          <div class="hero-actions reveal">
+            <a class="button button-primary magnetic" href="#services">
+              Explore services
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="text-link" href="#contact">Start a conversation <span>↗</span></a>
+          </div>
+        </div>
+
+        <div class="hero-portrait reveal">
+          <div class="id-display" data-id-display>
+            <svg class="lanyard" data-lanyard viewBox="0 0 360 500" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="lanyard-fabric" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#10264c" />
+                  <stop offset=".35" stop-color="#21477e" />
+                  <stop offset=".68" stop-color="#29538b" />
+                  <stop offset="1" stop-color="#122b52" />
+                </linearGradient>
+                <pattern id="lanyard-weave" width="4" height="4" patternUnits="userSpaceOnUse">
+                  <path d="M0 1H4 M0 3H4" stroke="#b4c9e8" stroke-opacity=".19" stroke-width=".55" />
+                  <path d="M1 0V4 M3 0V4" stroke="#06162d" stroke-opacity=".22" stroke-width=".5" />
+                </pattern>
+                <linearGradient id="pin-metal" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#f7fbff" />
+                  <stop offset=".35" stop-color="#a8b7c8" />
+                  <stop offset=".65" stop-color="#526171" />
+                  <stop offset="1" stop-color="#dce5ee" />
+                </linearGradient>
+                <linearGradient id="pushpin-plastic" x1="0" y1="0" x2="1" y2=".2">
+                  <stop offset="0" stop-color="#790d17" />
+                  <stop offset=".18" stop-color="#d51c24" />
+                  <stop offset=".42" stop-color="#ff5148" />
+                  <stop offset=".7" stop-color="#d91c23" />
+                  <stop offset="1" stop-color="#820c18" />
+                </linearGradient>
+                <radialGradient id="pushpin-cap" cx=".3" cy=".22" r=".85">
+                  <stop offset="0" stop-color="#ffaaa0" />
+                  <stop offset=".22" stop-color="#ff4c43" />
+                  <stop offset=".66" stop-color="#d81a22" />
+                  <stop offset="1" stop-color="#850b18" />
+                </radialGradient>
+                <path id="lanyard-left-guide" />
+                <path id="lanyard-right-guide" />
+              </defs>
+              <path class="lanyard-shadow" data-lanyard-shadow />
+              <path class="lanyard-ribbon" data-lanyard-ribbon />
+              <path class="lanyard-edge" data-lanyard-edge />
+              <g class="lanyard-print" aria-hidden="true">
+                <text dy="2.5"><textPath href="#lanyard-left-guide" startOffset="3%" data-lanyard-print /></text>
+                <text dy="2.5"><textPath href="#lanyard-right-guide" startOffset="3%" data-lanyard-print /></text>
+              </g>
+              <g class="lanyard-pin" data-lanyard-pin>
+                <path d="M-37 2 -30 -9 H30 L37 2 24 20 H-24Z" fill="#09172e" stroke="#263b59" />
+                <path d="M-37 2 -30 -9 -27 3Z M37 2 30 -9 27 3Z" fill="#d42c31" />
+                <path d="M-27 3 -24 20 H24 L27 3Z" fill="url(#lanyard-weave)" />
+                <g transform="translate(0 1) rotate(24)">
+                  <ellipse cx="0" cy="16" rx="4" ry="1" fill="#030a16" opacity=".55" />
+                  <path d="M-1.8 3 1.8 3 0 16 -1 13Z" fill="url(#pin-metal)" stroke="#465568" stroke-width=".45" />
+                  <path d="M-11 0 Q-12 5 -7 7 Q0 10 8 6 Q12 4 11 0Z" fill="#8e101b" />
+                  <ellipse cx="0" cy="0" rx="11" ry="5.8" fill="url(#pushpin-cap)" stroke="#9c1520" stroke-width=".7" />
+                  <path d="M-5 -15 Q-4 -8 -7 -1 Q0 4 7 -1 Q4 -8 5 -15Z" fill="url(#pushpin-plastic)" stroke="#a1121d" stroke-width=".6" />
+                  <path d="M-3 -12 Q-3 -6 -5 -2" fill="none" stroke="#ff8c7d" stroke-width="1" stroke-linecap="round" opacity=".65" />
+                  <path d="M-9 -17 Q-9 -12 -5 -11 Q0 -9 6 -12 Q9 -13 9 -17Z" fill="#9c101b" />
+                  <ellipse cx="0" cy="-17" rx="9" ry="5" fill="url(#pushpin-cap)" stroke="#aa1721" stroke-width=".6" />
+                  <path d="M-6 -19 Q-3 -21 1 -21" fill="none" stroke="#ffd0bb" stroke-width=".9" stroke-linecap="round" opacity=".7" />
+                  <text x="0" y="-15.5" text-anchor="middle" fill="#ffc637" font-family="Arial, sans-serif" font-size="4.5" font-weight="800">AMA</text>
+                </g>
+              </g>
+            </svg>
+            <div class="id-card" data-id-card role="group" aria-label="Interactive employee ID card">
+              <div class="id-card-flipper">
+              <div class="id-card-face id-card-front" data-id-front>
+              <div class="id-card-rim">
+                <div class="id-photo"><img src="dexter-profile.jpg" alt="Portrait of Dexter Pamplona" draggable="false" /></div>
+                <div class="id-info">
+                  <div class="id-details">
+                    <strong><span class="id-name-first">Dexter</span> <span class="id-name-last">Pamplona</span></strong>
+                    <span class="id-role"><span aria-hidden="true">// </span>SOFTWARE DEVELOPER</span>
+                  </div>
+                  <div class="id-meta">
+                    <span><span class="id-meta-label">ID<span aria-hidden="true">:</span></span><b>01</b></span>
+                    <span><span class="id-meta-label">FOCUS<span aria-hidden="true">:</span></span><b>Design + code</b></span>
+                  </div>
+                </div>
+              </div>
+              <button class="id-front-toggle" type="button" data-id-flip-front aria-label="Flip ID to view contact details"></button>
+              </div>
+              <div class="id-card-face id-card-back" data-id-back aria-hidden="true" inert>
+                <div class="id-back-content">
+                  <div class="id-back-header">
+                    <svg class="id-back-art" viewBox="0 0 90 90" aria-hidden="true">
+                      <defs>
+                        <pattern id="id-back-diamonds" width="24" height="24" patternUnits="userSpaceOnUse">
+                          <path d="M12 0 24 12 12 24 0 12Z M12 5 19 12 12 19 5 12Z" fill="none" stroke="#e7b52d" stroke-width="1.6" />
+                        </pattern>
+                      </defs>
+                      <path d="M40 0H90V90H0Z" fill="url(#id-back-diamonds)" />
+                      <path d="M76 0H90V14L25 90H12Z" fill="#e7b52d" />
+                      <path d="M84 0H90V8L19 90H12Z" fill="#c83a40" />
+                    </svg>
+                    <span class="id-back-kicker">CONTACT PROFILE</span>
+                    <strong class="id-back-name">Dexter Pamplona</strong>
+                    <span class="id-back-role">Software Developer</span>
+                  </div>
+                  <dl class="id-back-details">
+                    <div>
+                      <dt><span class="id-detail-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m4 7 8 6 8-6" /></svg></span>Email</dt>
+                      <dd><a href="mailto:pamplonadexter16@gmail.com">pamplonadexter16@gmail.com</a></dd>
+                    </div>
+                    <div>
+                      <dt><span class="id-detail-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3 5 4c-1 .4-1.5 1.4-1.3 2.4 1.3 7.2 6.7 12.6 13.9 13.9 1 .2 2-.3 2.4-1.3l1-3-5-2-1.8 2.3a14 14 0 0 1-6.5-6.5L10 8Z" /></svg></span>Phone</dt>
+                      <dd><a href="tel:09700841946">09700841946</a></dd>
+                    </div>
+                    <div>
+                      <dt><span class="id-detail-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" /><circle cx="12" cy="10" r="2.5" /></svg></span>Location</dt>
+                      <dd>Banisilan, North Cotabato</dd>
+                    </div>
+                    <div>
+                      <dt><span class="id-detail-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5Z M6 11v5c4 3 8 3 12 0v-5 M22 9v6" /></svg></span>School</dt>
+                      <dd>ACLC College of Bukidnon</dd>
+                    </div>
+                  </dl>
+                  <div class="id-back-footer">
+                    <button class="id-back-toggle" type="button" data-id-flip-back>↶ View front</button>
+                    <span aria-hidden="true">ID 01</span>
+                  </div>
+                </div>
+              </div>
+              </div>
+              <div class="id-clip" aria-hidden="true">
+                <svg viewBox="0 0 36 76" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="clasp-steel" x1="0" y1="0" x2="1" y2=".2">
+                      <stop offset="0" stop-color="#526474" />
+                      <stop offset=".18" stop-color="#dce8f0" />
+                      <stop offset=".36" stop-color="#ffffff" />
+                      <stop offset=".55" stop-color="#8a9dad" />
+                      <stop offset=".78" stop-color="#e4edf3" />
+                      <stop offset="1" stop-color="#566777" />
+                    </linearGradient>
+                    <linearGradient id="clasp-fabric" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0" stop-color="#0b2347" />
+                      <stop offset=".45" stop-color="#285384" />
+                      <stop offset="1" stop-color="#102846" />
+                    </linearGradient>
+                  </defs>
+                  <path d="M3 1 H33 L32 8 Q29 10 31 14 L29 20 Q18 24 7 20 L5 14 Q7 10 4 8Z" fill="#12171e" stroke="#343c45" />
+                  <path d="M5 3 H31 M7 16 Q18 19 29 16" fill="none" stroke="#525c68" stroke-width="1" />
+                  <rect x="6" y="19" width="24" height="3" rx="1" fill="url(#clasp-steel)" />
+                  <path d="M7 23 Q18 21 29 23 L28 48 Q18 50 8 48Z" fill="url(#clasp-fabric)" stroke="#091b35" />
+                  <path d="M9 26 10 46 M27 26 26 46" stroke="#83a0bd" stroke-width=".65" stroke-dasharray="1 1.5" />
+                  <path d="M18 28 23 34 18 40 13 34Z" fill="#e33736" stroke="#e7eff8" stroke-width=".8" />
+                  <circle cx="18" cy="45" r="2.2" fill="url(#clasp-steel)" stroke="#576b7d" stroke-width=".5" />
+                  <path d="M9 48 Q10 55 18 55 Q26 55 27 48" fill="none" stroke="#566778" stroke-width="3.5" />
+                  <path d="M9 48 Q10 55 18 55 Q26 55 27 48" fill="none" stroke="url(#clasp-steel)" stroke-width="2.2" />
+                  <rect x="15" y="54" width="6" height="6" rx="2" fill="url(#clasp-steel)" stroke="#526475" stroke-width=".65" />
+                  <path d="M17 59 Q11 62 10 68 Q9 73 14 74 Q20 76 23 71 L25 63 Q25 61 22 60 L20 59Z M18 63 Q14 65 13 69 Q12 72 16 72 Q20 73 21 69 L22 64 Q22 62 20 62Z" fill="url(#clasp-steel)" fill-rule="evenodd" stroke="#536574" stroke-width=".7" />
+                  <path d="M22 62 24 68" stroke="#f5faff" stroke-width="1.1" stroke-linecap="round" />
+                </svg>
+              </div>
+            </div>
+            <p class="id-hint" aria-hidden="true">CLICK TO FLIP · DRAG TO SWING <span>↗</span></p>
+          </div>
+          <div class="portrait-note note-one" aria-hidden="true">
+            <span>Currently</span>
+            <strong>Building useful things</strong>
+          </div>
+          <div class="portrait-note note-two" aria-hidden="true">
+            <span>Focus</span>
+            <strong>Design + code</strong>
+          </div>
+        </div>
+
+        <div class="hero-index" aria-hidden="true">
+          <span>01</span>
+          <i></i>
+          <span>05</span>
+        </div>
+      </section>
+
+      <section class="capability-strip" aria-label="Core capabilities">
+        <div class="strip-track">
+          <span>Frontend engineering</span><i>✦</i>
+          <span>Product development</span><i>✦</i>
+          <span>Creative interfaces</span><i>✦</i>
+          <span>Scalable systems</span><i>✦</i>
+          <span>Frontend engineering</span><i>✦</i>
+          <span>Product development</span><i>✦</i>
+          <span>Creative interfaces</span><i>✦</i>
+          <span>Scalable systems</span><i>✦</i>
+        </div>
+      </section>
+
+      <section class="about section-shell" id="about" aria-labelledby="about-title">
+        <div class="section-kicker reveal"><span>01</span><p>About me</p></div>
+        <div class="about-layout">
+          <h2 id="about-title" class="reveal">
+            The sweet spot between
+            <em>how it looks</em>
+            and
+            <em>how it works.</em>
+          </h2>
+          <div class="about-copy reveal">
+            <p class="lead">
+              I’m a multidisciplinary software developer who cares about the
+              whole experience—not only the code that powers it.
+            </p>
+            <p>
+              Over the last 8 years, I’ve helped ambitious teams turn complex
+              problems into clear, high-quality products. I bring design intuition,
+              engineering rigor, and a bias toward useful outcomes.
+            </p>
+            <a class="inline-link" href="#contact">Let’s make something <span>↗</span></a>
+          </div>
+        </div>
+        <div class="metrics reveal">
+          <div><strong>8+</strong><span>Years of hands-on experience</span></div>
+          <div><strong>∞</strong><span>Curiosity for better solutions</span></div>
+          <div><strong>100%</strong><span>Attention to the details</span></div>
+        </div>
+      </section>
+
+      <section class="skills section-shell" id="skills" aria-labelledby="skills-title">
+        <div class="section-kicker reveal"><span>02</span><p>Skills &amp; technologies</p></div>
+        <div class="section-heading">
+          <h2 id="skills-title" class="reveal">Skills &amp; expertise.<br /><em>From code to deployment.</em></h2>
+          <p class="reveal">
+            My toolkit covers web development, databases, deployment, and
+            network simulation.
+          </p>
+        </div>
+        <div class="skill-grid">
+          <article class="skill-card reveal">
+            <div class="skill-card-heading">
+              <h3>Programming languages</h3><span class="card-index" aria-hidden="true">01</span>
+            </div>
+            <ul class="skill-tools">
+              <li class="skill-tool">
+                <span class="skill-logo"><img src="assets/skills/javascript.svg" alt="" width="30" height="30" loading="lazy" decoding="async" /></span>
+                <span class="skill-tool-copy"><strong>JavaScript</strong><small>Interactive web development</small></span>
+              </li>
+              <li class="skill-tool">
+                <span class="skill-logo"><img src="assets/skills/php.svg" alt="" width="30" height="30" loading="lazy" decoding="async" /></span>
+                <span class="skill-tool-copy"><strong>PHP</strong><small>Server-side development</small></span>
+              </li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-card-heading">
+              <h3>Web &amp; frontend</h3><span class="card-index" aria-hidden="true">02</span>
+            </div>
+            <ul class="skill-tools">
+              <li class="skill-tool">
+                <span class="skill-logo"><img src="assets/skills/html5.svg" alt="" width="30" height="30" loading="lazy" decoding="async" /></span>
+                <span class="skill-tool-copy"><strong>HTML</strong><small>Page structure</small></span>
+              </li>
+              <li class="skill-tool">
+                <span class="skill-logo"><img src="assets/skills/css3.svg" alt="" width="30" height="30" loading="lazy" decoding="async" /></span>
+                <span class="skill-tool-copy"><strong>CSS</strong><small>Interface styling</small></span>
+              </li>
+              <li class="skill-tool">
+                <span class="skill-logo"><img src="assets/skills/react.svg" alt="" width="30" height="30" loading="lazy" decoding="async" /></span>
+                <span class="skill-tool-copy"><strong>React</strong><small>Component-based interfaces</small></span>
+              </li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-card-heading">
+              <h3>Backend</h3><span class="card-index" aria-hidden="true">03</span>
+            </div>
+            <ul class="skill-tools">
+              <li class="skill-tool">
+                <span class="skill-logo"><img src="assets/skills/nodejs.svg" alt="" width="30" height="30" loading="lazy" decoding="async" /></span>
+                <span class="skill-tool-copy"><strong>Node.js</strong><small>JavaScript runtime</small></span>
+              </li>
+              <li class="skill-tool">
+                <span class="skill-logo"><img src="assets/skills/express.svg" alt="" width="30" height="30" loading="lazy" decoding="async" /></span>
+                <span class="skill-tool-copy"><strong>Express</strong><small>Web application framework</small></span>
+              </li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-card-heading">
+              <h3>Databases</h3><span class="card-index" aria-hidden="true">04</span>
+            </div>
+            <ul class="skill-tools">
+              <li class="skill-tool">
+                <span class="skill-logo"><img src="assets/skills/supabase.svg" alt="" width="30" height="30" loading="lazy" decoding="async" /></span>
+                <span class="skill-tool-copy"><strong>Supabase</strong><small>Backend and database platform</small></span>
+              </li>
+              <li class="skill-tool">
+                <span class="skill-logo"><img src="assets/skills/mysql.svg" alt="" width="30" height="30" loading="lazy" decoding="async" /></span>
+                <span class="skill-tool-copy"><strong>MySQL</strong><small>Relational database</small></span>
+              </li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-card-heading">
+              <h3>Development &amp; deployment</h3><span class="card-index" aria-hidden="true">05</span>
+            </div>
+            <ul class="skill-tools">
+              <li class="skill-tool">
+                <span class="skill-logo"><img src="assets/skills/xampp.svg" alt="" width="30" height="30" loading="lazy" decoding="async" /></span>
+                <span class="skill-tool-copy"><strong>XAMPP</strong><small>Local development environment</small></span>
+              </li>
+              <li class="skill-tool">
+                <span class="skill-logo"><img src="assets/skills/github.svg" alt="" width="30" height="30" loading="lazy" decoding="async" /></span>
+                <span class="skill-tool-copy"><strong>GitHub</strong><small>Repository hosting</small></span>
+              </li>
+              <li class="skill-tool">
+                <span class="skill-logo"><img src="assets/skills/vercel.svg" alt="" width="30" height="30" loading="lazy" decoding="async" /></span>
+                <span class="skill-tool-copy"><strong>Vercel</strong><small>Web deployment</small></span>
+              </li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-card-heading">
+              <h3>Networking</h3><span class="card-index" aria-hidden="true">06</span>
+            </div>
+            <ul class="skill-tools">
+              <li class="skill-tool">
+                <span class="skill-logo"><img src="assets/skills/packet-tracer.png" alt="" width="30" height="30" loading="lazy" decoding="async" /></span>
+                <span class="skill-tool-copy"><strong>Cisco Packet Tracer</strong><small>Network simulation</small></span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="services section-shell" id="services" aria-labelledby="services-title">
+        <div class="section-kicker reveal"><span>03</span><p>Services</p></div>
+        <div class="services-layout">
+          <div class="services-copy">
+            <h2 id="services-title" class="reveal">From first sketch<br />to <em>shipping code.</em></h2>
+            <p class="reveal">
+              Flexible, senior-level support for teams that need a thoughtful partner
+              from idea to launch.
+            </p>
+          </div>
+          <div class="service-list">
+            <article class="service-row reveal">
+              <span>01</span><h3>Product Engineering</h3><p>End-to-end development of responsive, polished web products.</p><i>↗</i>
+            </article>
+            <article class="service-row reveal">
+              <span>02</span><h3>Frontend Development</h3><p>Accessible interfaces with smooth motion and strong performance.</p><i>↗</i>
+            </article>
+            <article class="service-row reveal">
+              <span>03</span><h3>UI / UX Engineering</h3><p>Design-aware implementation that protects the original experience.</p><i>↗</i>
+            </article>
+            <article class="service-row reveal">
+              <span>04</span><h3>Technical Direction</h3><p>Architecture, stack decisions, and pragmatic product guidance.</p><i>↗</i>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="experience section-shell" id="experience" aria-labelledby="experience-title">
+        <div class="section-kicker reveal"><span>04</span><p>Experience / Education</p></div>
+        <div class="experience-layout">
+          <h2 id="experience-title" class="reveal">Built through<br /><em>experience.</em></h2>
+          <div class="timeline">
+            <article class="timeline-row reveal">
+              <div><span>2018 — Present</span><small>Independent</small></div>
+              <div><h3>Full-Stack Software Developer</h3><p>Building complete digital products for ambitious teams, from architecture and interfaces to launch.</p></div>
+            </article>
+            <article class="timeline-row reveal">
+              <div><span>8+ years</span><small>Core practice</small></div>
+              <div><h3>Product &amp; Frontend Engineering</h3><p>Turning complex requirements into clear, responsive, and maintainable experiences.</p></div>
+            </article>
+            <article class="timeline-row reveal">
+              <div><span>Always</span><small>Learning</small></div>
+              <div><h3>Continuous technical education</h3><p>Keeping pace with modern web tools, product practices, and thoughtful engineering standards.</p></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section-shell" id="contact" aria-labelledby="contact-title">
+        <div class="section-kicker reveal"><span>05</span><p>Start a project</p></div>
+        <div class="contact-layout">
+          <div class="contact-copy">
+            <h2 id="contact-title" class="reveal">Have an idea?<br /><em>Let’s make it real.</em></h2>
+            <p class="reveal">
+              Tell me about your project, product, or challenge. I’ll reply with
+              questions, ideas, and a clear next step.
+            </p>
+            <a class="email-link reveal" href="mailto:hello@dexterpamplona.design">
+              hello@dexterpamplona.design <span>↗</span>
+            </a>
+          </div>
+          <form class="contact-form reveal" data-contact-form>
+            <label><span>Your name</span><input type="text" name="name" autocomplete="name" placeholder="What should I call you?" required /></label>
+            <label><span>Email address</span><input type="email" name="email" autocomplete="email" placeholder="you@company.com" required /></label>
+            <label><span>Tell me about the project</span><textarea name="message" rows="4" placeholder="A little context goes a long way..." required></textarea></label>
+            <button class="button button-primary magnetic" type="submit">
+              Send project inquiry <span aria-hidden="true">↗</span>
+            </button>
+            <p class="form-note" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-shell">
+      <div class="footer-main">
+        <a class="brand footer-brand" href="#top">
+          <img class="brand-logo" src="dexter-profile.jpg" alt="" aria-hidden="true" />
+          <span class="brand-name">Dexter Pamplona<small>Software developer</small></span>
+        </a>
+        <p>Thoughtful digital products,<br />built with code and care.</p>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Dexter Pamplona</span>
+        <div class="social-links">
+          <a href="https://www.facebook.com/drexlerbeat.pamplona" target="_blank" rel="noreferrer" aria-label="Facebook" title="Facebook">
+            <img src="assets/skills/facebook.svg" alt="" width="20" height="20" />
+          </a>
+          <a href="https://www.instagram.com/lxt_erun?hvrq=MWF5enQ0dTRzY3A3bA%3D%3D" target="_blank" rel="noreferrer" aria-label="Instagram" title="Instagram">
+            <img src="assets/skills/instagram.svg" alt="" width="20" height="20" />
+          </a>
+          <a href="https://github.com/lexterun" target="_blank" rel="noreferrer" aria-label="GitHub" title="GitHub">
+            <img src="assets/skills/github.svg" alt="" width="20" height="20" />
+          </a>
+        </div>
+        <a href="#top">Back to top <span>↑</span></a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
